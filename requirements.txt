@@ -1,0 +1,39 @@
+# 人脸检测与识别系统 —— Python 依赖清单
+# 实测环境：Windows 11 + Anaconda 虚拟环境 machine_vision + Python 3.10 + RTX 4060 Laptop
+# 下面的版本号是本项目跑通时实际安装的版本，按此安装可复现实验结果。
+#
+# 安装方法（在激活的 machine_vision 环境里执行）：
+#   pip install -r requirements.txt -i https://download.pytorch.org/whl/cu126
+# 说明：torch / torchvision 必须走 PyTorch 官方源或镜像源，PyPI 上默认给的是 CPU 版；
+#      若用 PyPI 装成了 CPU 版，ultralytics 会静默退回 CPU，速度慢约 16 倍。
+
+# ---- 深度学习框架（CUDA 12.6，对应显卡驱动 >= 525）----
+torch==2.14.1+cu126
+torchvision==0.29.1+cu126
+
+# ---- 目标检测：YOLOv8n 训练与推理 ----
+ultralytics==8.4.55
+
+# ---- 人脸识别：VGG-Face / ArcFace 特征提取 ----
+deepface==0.0.104
+
+# ---- 图像处理与数值计算 ----
+opencv-python==4.10.0.84
+numpy==2.2.6
+pillow==12.3.0
+
+# ---- 实验评测与绘图（读 results.csv、生成对比图）----
+pandas==2.3.3
+matplotlib==3.10.9
+pyyaml>=6.0
+
+# ---- deepface 的运行时依赖----
+gdown==6.5.1
+retina-face==0.0.19
+onnxruntime==1.23.2
+
+# 注意：
+# 1) 环境里 opencv-contrib-python-headless会与cv2模块冲突。
+# 2) 只有 CPU 的机器：把上面两行 torch 换成 torch==2.14.1 与 torchvision==0.29.1（去掉 +cu126），
+#    并把 main.py 里的 DEVICE 改成 "cpu"。
+# 3) 首次运行 main.py 会自动下载 VGG-Face 权重（约 553 MB）到 DEEPFACE_HOME 指向的目录。

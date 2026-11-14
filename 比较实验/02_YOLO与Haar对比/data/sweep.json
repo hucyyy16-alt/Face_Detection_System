@@ -1,0 +1,527 @@
+{
+  "haar": [
+    {
+      "images": 300,
+      "faces": 2768,
+      "tp": 743,
+      "fp": 1655,
+      "fn": 2025,
+      "precision": 0.3098,
+      "recall": 0.2684,
+      "f1": 0.2877,
+      "fp_per_frame": 5.52,
+      "fn_per_frame": 6.75,
+      "perfect_frame_rate": 2.0,
+      "ms_per_frame": 122.0,
+      "bucket": {
+        "small": {
+          "hit": 552,
+          "total": 2397,
+          "recall": 0.2303
+        },
+        "medium": {
+          "hit": 124,
+          "total": 245,
+          "recall": 0.5061
+        },
+        "large": {
+          "hit": 67,
+          "total": 126,
+          "recall": 0.5317
+        }
+      },
+      "scale": 1.05,
+      "neigh": 3
+    },
+    {
+      "images": 300,
+      "faces": 2768,
+      "tp": 671,
+      "fp": 874,
+      "fn": 2097,
+      "precision": 0.4343,
+      "recall": 0.2424,
+      "f1": 0.3112,
+      "fp_per_frame": 2.91,
+      "fn_per_frame": 6.99,
+      "perfect_frame_rate": 4.7,
+      "ms_per_frame": 119.4,
+      "bucket": {
+        "small": {
+          "hit": 487,
+          "total": 2397,
+          "recall": 0.2032
+        },
+        "medium": {
+          "hit": 120,
+          "total": 245,
+          "recall": 0.4898
+        },
+        "large": {
+          "hit": 64,
+          "total": 126,
+          "recall": 0.5079
+        }
+      },
+      "scale": 1.05,
+      "neigh": 5
+    },
+    {
+      "images": 300,
+      "faces": 2768,
+      "tp": 605,
+      "fp": 443,
+      "fn": 2163,
+      "precision": 0.5773,
+      "recall": 0.2186,
+      "f1": 0.3171,
+      "fp_per_frame": 1.48,
+      "fn_per_frame": 7.21,
+      "perfect_frame_rate": 8.0,
+      "ms_per_frame": 83.0,
+      "bucket": {
+        "small": {
+          "hit": 428,
+          "total": 2397,
+          "recall": 0.1786
+        },
+        "medium": {
+          "hit": 114,
+          "total": 245,
+          "recall": 0.4653
+        },
+        "large": {
+          "hit": 63,
+          "total": 126,
+          "recall": 0.5
+        }
+      },
+      "scale": 1.05,
+      "neigh": 8
+    },
+    {
+      "images": 300,
+      "faces": 2768,
+      "tp": 649,
+      "fp": 638,
+      "fn": 2119,
+      "precision": 0.5043,
+      "recall": 0.2345,
+      "f1": 0.3201,
+      "fp_per_frame": 2.13,
+      "fn_per_frame": 7.06,
+      "perfect_frame_rate": 5.0,
+      "ms_per_frame": 45.9,
+      "bucket": {
+        "small": {
+          "hit": 468,
+          "total": 2397,
+          "recall": 0.1952
+        },
+        "medium": {
+          "hit": 116,
+          "total": 245,
+          "recall": 0.4735
+        },
+        "large": {
+          "hit": 65,
+          "total": 126,
+          "recall": 0.5159
+        }
+      },
+      "scale": 1.1,
+      "neigh": 3
+    },
+    {
+      "images": 300,
+      "faces": 2768,
+      "tp": 551,
+      "fp": 293,
+      "fn": 2217,
+      "precision": 0.6528,
+      "recall": 0.1991,
+      "f1": 0.3051,
+      "fp_per_frame": 0.98,
+      "fn_per_frame": 7.39,
+      "perfect_frame_rate": 11.3,
+      "ms_per_frame": 45.4,
+      "bucket": {
+        "small": {
+          "hit": 384,
+          "total": 2397,
+          "recall": 0.1602
+        },
+        "medium": {
+          "hit": 108,
+          "total": 245,
+          "recall": 0.4408
+        },
+        "large": {
+          "hit": 59,
+          "total": 126,
+          "recall": 0.4683
+        }
+      },
+      "scale": 1.1,
+      "neigh": 5
+    },
+    {
+      "images": 300,
+      "faces": 2768,
+      "tp": 455,
+      "fp": 124,
+      "fn": 2313,
+      "precision": 0.7858,
+      "recall": 0.1644,
+      "f1": 0.2719,
+      "fp_per_frame": 0.41,
+      "fn_per_frame": 7.71,
+      "perfect_frame_rate": 14.7,
+      "ms_per_frame": 60.2,
+      "bucket": {
+        "small": {
+          "hit": 299,
+          "total": 2397,
+          "recall": 0.1247
+        },
+        "medium": {
+          "hit": 104,
+          "total": 245,
+          "recall": 0.4245
+        },
+        "large": {
+          "hit": 52,
+          "total": 126,
+          "recall": 0.4127
+        }
+      },
+      "scale": 1.1,
+      "neigh": 8
+    },
+    {
+      "images": 300,
+      "faces": 2768,
+      "tp": 420,
+      "fp": 137,
+      "fn": 2348,
+      "precision": 0.754,
+      "recall": 0.1517,
+      "f1": 0.2526,
+      "fp_per_frame": 0.46,
+      "fn_per_frame": 7.83,
+      "perfect_frame_rate": 14.0,
+      "ms_per_frame": 29.1,
+      "bucket": {
+        "small": {
+          "hit": 266,
+          "total": 2397,
+          "recall": 0.111
+        },
+        "medium": {
+          "hit": 100,
+          "total": 245,
+          "recall": 0.4082
+        },
+        "large": {
+          "hit": 54,
+          "total": 126,
+          "recall": 0.4286
+        }
+      },
+      "scale": 1.3,
+      "neigh": 3
+    },
+    {
+      "images": 300,
+      "faces": 2768,
+      "tp": 309,
+      "fp": 44,
+      "fn": 2459,
+      "precision": 0.8754,
+      "recall": 0.1116,
+      "f1": 0.198,
+      "fp_per_frame": 0.15,
+      "fn_per_frame": 8.2,
+      "perfect_frame_rate": 16.0,
+      "ms_per_frame": 31.1,
+      "bucket": {
+        "small": {
+          "hit": 174,
+          "total": 2397,
+          "recall": 0.0726
+        },
+        "medium": {
+          "hit": 91,
+          "total": 245,
+          "recall": 0.3714
+        },
+        "large": {
+          "hit": 44,
+          "total": 126,
+          "recall": 0.3492
+        }
+      },
+      "scale": 1.3,
+      "neigh": 5
+    },
+    {
+      "images": 300,
+      "faces": 2768,
+      "tp": 216,
+      "fp": 23,
+      "fn": 2552,
+      "precision": 0.9038,
+      "recall": 0.078,
+      "f1": 0.1437,
+      "fp_per_frame": 0.08,
+      "fn_per_frame": 8.51,
+      "perfect_frame_rate": 14.7,
+      "ms_per_frame": 33.0,
+      "bucket": {
+        "small": {
+          "hit": 99,
+          "total": 2397,
+          "recall": 0.0413
+        },
+        "medium": {
+          "hit": 81,
+          "total": 245,
+          "recall": 0.3306
+        },
+        "large": {
+          "hit": 36,
+          "total": 126,
+          "recall": 0.2857
+        }
+      },
+      "scale": 1.3,
+      "neigh": 8
+    }
+  ],
+  "yolo": [
+    {
+      "images": 300,
+      "faces": 2768,
+      "tp": 2168,
+      "fp": 1926,
+      "fn": 600,
+      "precision": 0.5296,
+      "recall": 0.7832,
+      "f1": 0.6319,
+      "fp_per_frame": 6.42,
+      "fn_per_frame": 2.0,
+      "perfect_frame_rate": 53.7,
+      "ms_per_frame": 31.4,
+      "bucket": {
+        "small": {
+          "hit": 1808,
+          "total": 2397,
+          "recall": 0.7543
+        },
+        "medium": {
+          "hit": 237,
+          "total": 245,
+          "recall": 0.9673
+        },
+        "large": {
+          "hit": 123,
+          "total": 126,
+          "recall": 0.9762
+        }
+      },
+      "conf": 0.1
+    },
+    {
+      "images": 300,
+      "faces": 2768,
+      "tp": 2032,
+      "fp": 778,
+      "fn": 736,
+      "precision": 0.7231,
+      "recall": 0.7341,
+      "f1": 0.7286,
+      "fp_per_frame": 2.59,
+      "fn_per_frame": 2.45,
+      "perfect_frame_rate": 57.7,
+      "ms_per_frame": 25.5,
+      "bucket": {
+        "small": {
+          "hit": 1675,
+          "total": 2397,
+          "recall": 0.6988
+        },
+        "medium": {
+          "hit": 235,
+          "total": 245,
+          "recall": 0.9592
+        },
+        "large": {
+          "hit": 122,
+          "total": 126,
+          "recall": 0.9683
+        }
+      },
+      "conf": 0.2
+    },
+    {
+      "images": 300,
+      "faces": 2768,
+      "tp": 1912,
+      "fp": 341,
+      "fn": 856,
+      "precision": 0.8486,
+      "recall": 0.6908,
+      "f1": 0.7616,
+      "fp_per_frame": 1.14,
+      "fn_per_frame": 2.85,
+      "perfect_frame_rate": 60.0,
+      "ms_per_frame": 24.5,
+      "bucket": {
+        "small": {
+          "hit": 1559,
+          "total": 2397,
+          "recall": 0.6504
+        },
+        "medium": {
+          "hit": 231,
+          "total": 245,
+          "recall": 0.9429
+        },
+        "large": {
+          "hit": 122,
+          "total": 126,
+          "recall": 0.9683
+        }
+      },
+      "conf": 0.3
+    },
+    {
+      "images": 300,
+      "faces": 2768,
+      "tp": 1775,
+      "fp": 142,
+      "fn": 993,
+      "precision": 0.9259,
+      "recall": 0.6413,
+      "f1": 0.7577,
+      "fp_per_frame": 0.47,
+      "fn_per_frame": 3.31,
+      "perfect_frame_rate": 60.0,
+      "ms_per_frame": 23.5,
+      "bucket": {
+        "small": {
+          "hit": 1428,
+          "total": 2397,
+          "recall": 0.5957
+        },
+        "medium": {
+          "hit": 226,
+          "total": 245,
+          "recall": 0.9224
+        },
+        "large": {
+          "hit": 121,
+          "total": 126,
+          "recall": 0.9603
+        }
+      },
+      "conf": 0.4
+    },
+    {
+      "images": 300,
+      "faces": 2768,
+      "tp": 1588,
+      "fp": 71,
+      "fn": 1180,
+      "precision": 0.9572,
+      "recall": 0.5737,
+      "f1": 0.7174,
+      "fp_per_frame": 0.24,
+      "fn_per_frame": 3.93,
+      "perfect_frame_rate": 59.7,
+      "ms_per_frame": 22.6,
+      "bucket": {
+        "small": {
+          "hit": 1244,
+          "total": 2397,
+          "recall": 0.519
+        },
+        "medium": {
+          "hit": 223,
+          "total": 245,
+          "recall": 0.9102
+        },
+        "large": {
+          "hit": 121,
+          "total": 126,
+          "recall": 0.9603
+        }
+      },
+      "conf": 0.5
+    },
+    {
+      "images": 300,
+      "faces": 2768,
+      "tp": 1326,
+      "fp": 23,
+      "fn": 1442,
+      "precision": 0.983,
+      "recall": 0.479,
+      "f1": 0.6442,
+      "fp_per_frame": 0.08,
+      "fn_per_frame": 4.81,
+      "perfect_frame_rate": 57.3,
+      "ms_per_frame": 14.5,
+      "bucket": {
+        "small": {
+          "hit": 988,
+          "total": 2397,
+          "recall": 0.4122
+        },
+        "medium": {
+          "hit": 217,
+          "total": 245,
+          "recall": 0.8857
+        },
+        "large": {
+          "hit": 121,
+          "total": 126,
+          "recall": 0.9603
+        }
+      },
+      "conf": 0.6
+    },
+    {
+      "images": 300,
+      "faces": 2768,
+      "tp": 961,
+      "fp": 5,
+      "fn": 1807,
+      "precision": 0.9948,
+      "recall": 0.3472,
+      "f1": 0.5147,
+      "fp_per_frame": 0.02,
+      "fn_per_frame": 6.02,
+      "perfect_frame_rate": 51.3,
+      "ms_per_frame": 11.2,
+      "bucket": {
+        "small": {
+          "hit": 639,
+          "total": 2397,
+          "recall": 0.2666
+        },
+        "medium": {
+          "hit": 202,
+          "total": 245,
+          "recall": 0.8245
+        },
+        "large": {
+          "hit": 120,
+          "total": 126,
+          "recall": 0.9524
+        }
+      },
+      "conf": 0.7
+    }
+  ]
+}

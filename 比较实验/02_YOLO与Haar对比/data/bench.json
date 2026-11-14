@@ -1,0 +1,45 @@
+{
+  "frames": 60,
+  "src": "4K 3840x2160 @59.94fps",
+  "haar_720p": {
+    "ms_mean": 37.3,
+    "ms_median": 37.0,
+    "fps": 26.8,
+    "n": 60
+  },
+  "haar_1080p": {
+    "ms_mean": 72.3,
+    "ms_median": 71.5,
+    "fps": 13.8,
+    "n": 60
+  },
+  "haar_4k": {
+    "ms_mean": 238.1,
+    "ms_median": 236.8,
+    "fps": 4.2,
+    "n": 60
+  },
+  "yolo640_720p": {
+    "ms_mean": 10.7,
+    "ms_median": 10.1,
+    "fps": 93.3,
+    "n": 60
+  },
+  "yolo640_4k": {
+    "ms_mean": 10.4,
+    "ms_median": 9.6,
+    "fps": 95.9,
+    "n": 60
+  },
+  "yolo1280_4k": {
+    "ms_mean": 26.3,
+    "ms_median": 25.2,
+    "fps": 38.0,
+    "n": 60
+  },
+  "counts_one_frame": {
+    "haar_4k": 6,
+    "yolo640_4k": 3,
+    "yolo1280_4k": 8
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "n_images": 300,
+  "conf_fixed": 0.5,
+  "conf_sweep": [
+    {
+      "conf": 0.2,
+      "precision": 0.7488,
+      "recall": 0.7459,
+      "f1": 0.7473,
+      "ms": 159.1,
+      "det_per_frame": 10.243333333333334
+    },
+    {
+      "conf": 0.3,
+      "precision": 0.8598,
+      "recall": 0.6998,
+      "f1": 0.7716,
+      "ms": 178.4,
+      "det_per_frame": 8.37
+    },
+    {
+      "conf": 0.4,
+      "precision": 0.93,
+      "recall": 0.6457,
+      "f1": 0.7622,
+      "ms": 183.9,
+      "det_per_frame": 7.14
+    },
+    {
+      "conf": 0.5,
+      "precision": 0.9651,
+      "recall": 0.565,
+      "f1": 0.7127,
+      "ms": 154.7,
+      "det_per_frame": 6.02
+    },
+    {
+      "conf": 0.6,
+      "precision": 0.9881,
+      "recall": 0.458,
+      "f1": 0.6259,
+      "ms": 140.7,
+      "det_per_frame": 4.766666666666667
+    },
+    {
+      "conf": 0.7,
+      "precision": 0.9947,
+      "recall": 0.3034,
+      "f1": 0.465,
+      "ms": 116.9,
+      "det_per_frame": 3.1366666666666667
+    }
+  ],
+  "imgsz_sweep": [
+    {
+      "imgsz": 640,
+      "precision": 0.9651,
+      "recall": 0.565,
+      "f1": 0.7127,
+      "ms": 162.7,
+      "small_recall": 0.5068,
+      "medium_recall": 0.9261,
+      "large_recall": 0.9489
+    },
+    {
+      "imgsz": 960,
+      "precision": 0.9704,
+      "recall": 0.659,
+      "f1": 0.7849,
+      "ms": 166.3,
+      "small_recall": 0.6171,
+      "medium_recall": 0.9225,
+      "large_recall": 0.927
+    },
+    {
+      "imgsz": 1280,
+      "precision": 0.9575,
+      "recall": 0.6862,
+      "f1": 0.7995,
+      "ms": 165.7,
+      "small_recall": 0.6509,
+      "medium_recall": 0.912,
+      "large_recall": 0.9051
+    }
+  ]
+}

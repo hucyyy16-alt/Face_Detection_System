@@ -1,0 +1,95 @@
+{
+  "haar_1.1_5": {
+    "images": 1500,
+    "faces": 17040,
+    "tp": 2622,
+    "fp": 1596,
+    "fn": 14418,
+    "precision": 0.6216,
+    "recall": 0.1539,
+    "f1": 0.2467,
+    "fp_per_frame": 1.06,
+    "fn_per_frame": 9.61,
+    "perfect_frame_rate": 9.6,
+    "ms_per_frame": 46.3,
+    "bucket": {
+      "small": {
+        "hit": 1617,
+        "total": 15008,
+        "recall": 0.1077
+      },
+      "medium": {
+        "hit": 649,
+        "total": 1381,
+        "recall": 0.4699
+      },
+      "large": {
+        "hit": 356,
+        "total": 651,
+        "recall": 0.5469
+      }
+    }
+  },
+  "yolo_conf0.25": {
+    "images": 1500,
+    "faces": 17040,
+    "tp": 10703,
+    "fp": 3242,
+    "fn": 6337,
+    "precision": 0.7675,
+    "recall": 0.6281,
+    "f1": 0.6909,
+    "fp_per_frame": 2.16,
+    "fn_per_frame": 4.22,
+    "perfect_frame_rate": 54.8,
+    "ms_per_frame": 14.8,
+    "bucket": {
+      "small": {
+        "hit": 8768,
+        "total": 15008,
+        "recall": 0.5842
+      },
+      "medium": {
+        "hit": 1303,
+        "total": 1381,
+        "recall": 0.9435
+      },
+      "large": {
+        "hit": 632,
+        "total": 651,
+        "recall": 0.9708
+      }
+    }
+  },
+  "yolo_conf0.5": {
+    "images": 1500,
+    "faces": 17040,
+    "tp": 8044,
+    "fp": 387,
+    "fn": 8996,
+    "precision": 0.9541,
+    "recall": 0.4721,
+    "f1": 0.6316,
+    "fp_per_frame": 0.26,
+    "fn_per_frame": 6.0,
+    "perfect_frame_rate": 56.3,
+    "ms_per_frame": 14.0,
+    "bucket": {
+      "small": {
+        "hit": 6152,
+        "total": 15008,
+        "recall": 0.4099
+      },
+      "medium": {
+        "hit": 1269,
+        "total": 1381,
+        "recall": 0.9189
+      },
+      "large": {
+        "hit": 623,
+        "total": 651,
+        "recall": 0.957
+      }
+    }
+  }
+}

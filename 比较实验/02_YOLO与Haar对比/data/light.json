@@ -1,0 +1,392 @@
+[
+  {
+    "gamma": 0.4,
+    "haar": {
+      "images": 250,
+      "faces": 2933,
+      "tp": 437,
+      "fp": 228,
+      "fn": 2496,
+      "precision": 0.6571,
+      "recall": 0.149,
+      "f1": 0.2429,
+      "fp_per_frame": 0.91,
+      "fn_per_frame": 9.98,
+      "perfect_frame_rate": 11.6,
+      "ms_per_frame": 86.3,
+      "bucket": {
+        "small": {
+          "hit": 259,
+          "total": 2590,
+          "recall": 0.1
+        },
+        "medium": {
+          "hit": 125,
+          "total": 241,
+          "recall": 0.5187
+        },
+        "large": {
+          "hit": 53,
+          "total": 102,
+          "recall": 0.5196
+        }
+      }
+    },
+    "yolo": {
+      "images": 250,
+      "faces": 2933,
+      "tp": 1230,
+      "fp": 37,
+      "fn": 1703,
+      "precision": 0.9708,
+      "recall": 0.4194,
+      "f1": 0.5857,
+      "fp_per_frame": 0.15,
+      "fn_per_frame": 6.81,
+      "perfect_frame_rate": 56.0,
+      "ms_per_frame": 71.4,
+      "bucket": {
+        "small": {
+          "hit": 910,
+          "total": 2590,
+          "recall": 0.3514
+        },
+        "medium": {
+          "hit": 226,
+          "total": 241,
+          "recall": 0.9378
+        },
+        "large": {
+          "hit": 94,
+          "total": 102,
+          "recall": 0.9216
+        }
+      }
+    }
+  },
+  {
+    "gamma": 0.6,
+    "haar": {
+      "images": 250,
+      "faces": 2933,
+      "tp": 438,
+      "fp": 227,
+      "fn": 2495,
+      "precision": 0.6586,
+      "recall": 0.1493,
+      "f1": 0.2435,
+      "fp_per_frame": 0.91,
+      "fn_per_frame": 9.98,
+      "perfect_frame_rate": 11.2,
+      "ms_per_frame": 246.6,
+      "bucket": {
+        "small": {
+          "hit": 258,
+          "total": 2590,
+          "recall": 0.0996
+        },
+        "medium": {
+          "hit": 125,
+          "total": 241,
+          "recall": 0.5187
+        },
+        "large": {
+          "hit": 55,
+          "total": 102,
+          "recall": 0.5392
+        }
+      }
+    },
+    "yolo": {
+      "images": 250,
+      "faces": 2933,
+      "tp": 1257,
+      "fp": 41,
+      "fn": 1676,
+      "precision": 0.9684,
+      "recall": 0.4286,
+      "f1": 0.5942,
+      "fp_per_frame": 0.16,
+      "fn_per_frame": 6.7,
+      "perfect_frame_rate": 57.6,
+      "ms_per_frame": 71.1,
+      "bucket": {
+        "small": {
+          "hit": 937,
+          "total": 2590,
+          "recall": 0.3618
+        },
+        "medium": {
+          "hit": 225,
+          "total": 241,
+          "recall": 0.9336
+        },
+        "large": {
+          "hit": 95,
+          "total": 102,
+          "recall": 0.9314
+        }
+      }
+    }
+  },
+  {
+    "gamma": 1.0,
+    "haar": {
+      "images": 250,
+      "faces": 2933,
+      "tp": 432,
+      "fp": 218,
+      "fn": 2501,
+      "precision": 0.6646,
+      "recall": 0.1473,
+      "f1": 0.2411,
+      "fp_per_frame": 0.87,
+      "fn_per_frame": 10.0,
+      "perfect_frame_rate": 12.0,
+      "ms_per_frame": 200.0,
+      "bucket": {
+        "small": {
+          "hit": 257,
+          "total": 2590,
+          "recall": 0.0992
+        },
+        "medium": {
+          "hit": 120,
+          "total": 241,
+          "recall": 0.4979
+        },
+        "large": {
+          "hit": 55,
+          "total": 102,
+          "recall": 0.5392
+        }
+      }
+    },
+    "yolo": {
+      "images": 250,
+      "faces": 2933,
+      "tp": 1262,
+      "fp": 50,
+      "fn": 1671,
+      "precision": 0.9619,
+      "recall": 0.4303,
+      "f1": 0.5946,
+      "fp_per_frame": 0.2,
+      "fn_per_frame": 6.68,
+      "perfect_frame_rate": 58.0,
+      "ms_per_frame": 11.5,
+      "bucket": {
+        "small": {
+          "hit": 940,
+          "total": 2590,
+          "recall": 0.3629
+        },
+        "medium": {
+          "hit": 226,
+          "total": 241,
+          "recall": 0.9378
+        },
+        "large": {
+          "hit": 96,
+          "total": 102,
+          "recall": 0.9412
+        }
+      }
+    }
+  },
+  {
+    "gamma": 1.4,
+    "haar": {
+      "images": 250,
+      "faces": 2933,
+      "tp": 446,
+      "fp": 229,
+      "fn": 2487,
+      "precision": 0.6607,
+      "recall": 0.1521,
+      "f1": 0.2472,
+      "fp_per_frame": 0.92,
+      "fn_per_frame": 9.95,
+      "perfect_frame_rate": 11.6,
+      "ms_per_frame": 245.2,
+      "bucket": {
+        "small": {
+          "hit": 266,
+          "total": 2590,
+          "recall": 0.1027
+        },
+        "medium": {
+          "hit": 124,
+          "total": 241,
+          "recall": 0.5145
+        },
+        "large": {
+          "hit": 56,
+          "total": 102,
+          "recall": 0.549
+        }
+      }
+    },
+    "yolo": {
+      "images": 250,
+      "faces": 2933,
+      "tp": 1203,
+      "fp": 43,
+      "fn": 1730,
+      "precision": 0.9655,
+      "recall": 0.4102,
+      "f1": 0.5757,
+      "fp_per_frame": 0.17,
+      "fn_per_frame": 6.92,
+      "perfect_frame_rate": 58.0,
+      "ms_per_frame": 70.2,
+      "bucket": {
+        "small": {
+          "hit": 880,
+          "total": 2590,
+          "recall": 0.3398
+        },
+        "medium": {
+          "hit": 226,
+          "total": 241,
+          "recall": 0.9378
+        },
+        "large": {
+          "hit": 97,
+          "total": 102,
+          "recall": 0.951
+        }
+      }
+    }
+  },
+  {
+    "gamma": 1.8,
+    "haar": {
+      "images": 250,
+      "faces": 2933,
+      "tp": 437,
+      "fp": 246,
+      "fn": 2496,
+      "precision": 0.6398,
+      "recall": 0.149,
+      "f1": 0.2417,
+      "fp_per_frame": 0.98,
+      "fn_per_frame": 9.98,
+      "perfect_frame_rate": 12.0,
+      "ms_per_frame": 244.2,
+      "bucket": {
+        "small": {
+          "hit": 256,
+          "total": 2590,
+          "recall": 0.0988
+        },
+        "medium": {
+          "hit": 126,
+          "total": 241,
+          "recall": 0.5228
+        },
+        "large": {
+          "hit": 55,
+          "total": 102,
+          "recall": 0.5392
+        }
+      }
+    },
+    "yolo": {
+      "images": 250,
+      "faces": 2933,
+      "tp": 1139,
+      "fp": 38,
+      "fn": 1794,
+      "precision": 0.9677,
+      "recall": 0.3883,
+      "f1": 0.5543,
+      "fp_per_frame": 0.15,
+      "fn_per_frame": 7.18,
+      "perfect_frame_rate": 57.6,
+      "ms_per_frame": 69.1,
+      "bucket": {
+        "small": {
+          "hit": 816,
+          "total": 2590,
+          "recall": 0.3151
+        },
+        "medium": {
+          "hit": 226,
+          "total": 241,
+          "recall": 0.9378
+        },
+        "large": {
+          "hit": 97,
+          "total": 102,
+          "recall": 0.951
+        }
+      }
+    }
+  },
+  {
+    "gamma": 2.2,
+    "haar": {
+      "images": 250,
+      "faces": 2933,
+      "tp": 454,
+      "fp": 220,
+      "fn": 2479,
+      "precision": 0.6736,
+      "recall": 0.1548,
+      "f1": 0.2517,
+      "fp_per_frame": 0.88,
+      "fn_per_frame": 9.92,
+      "perfect_frame_rate": 13.2,
+      "ms_per_frame": 245.6,
+      "bucket": {
+        "small": {
+          "hit": 269,
+          "total": 2590,
+          "recall": 0.1039
+        },
+        "medium": {
+          "hit": 128,
+          "total": 241,
+          "recall": 0.5311
+        },
+        "large": {
+          "hit": 57,
+          "total": 102,
+          "recall": 0.5588
+        }
+      }
+    },
+    "yolo": {
+      "images": 250,
+      "faces": 2933,
+      "tp": 1050,
+      "fp": 28,
+      "fn": 1883,
+      "precision": 0.974,
+      "recall": 0.358,
+      "f1": 0.5236,
+      "fp_per_frame": 0.11,
+      "fn_per_frame": 7.53,
+      "perfect_frame_rate": 56.4,
+      "ms_per_frame": 70.7,
+      "bucket": {
+        "small": {
+          "hit": 732,
+          "total": 2590,
+          "recall": 0.2826
+        },
+        "medium": {
+          "hit": 222,
+          "total": 241,
+          "recall": 0.9212
+        },
+        "large": {
+          "hit": 96,
+          "total": 102,
+          "recall": 0.9412
+        }
+      }
+    }
+  }
+]
