@@ -1,6 +1,6 @@
 # 人脸检测与识别系统
 
-课程实验三《人脸检测与识别》的完整实现：摄像头实时检测 → 深度特征提取 → 与本地底库比对 → 屏幕标注身份，另附三组可复现的对比实验与评测脚本。
+《人脸检测与识别》的完整实现：摄像头实时检测 → 深度特征提取 → 与本地底库比对 → 屏幕标注身份，另附三组可复现的对比实验与评测脚本。
 
 检测用自己训练的 **YOLOv8n**（WIDER FACE 微调），识别用 **DeepFace VGG-Face** 的 4096 维特征 + 余弦距离，传统方法用 **OpenCV Haar 级联** 作对照。
 
@@ -111,4 +111,4 @@ python train.py      # 100 epochs, imgsz=640, batch=16
 
 ## 说明
 
-检测模型基于 Ultralytics YOLOv8 在 WIDER FACE 上微调；识别特征来自 DeepFace 的 VGGFace 预训练权重。数据集版权归原作者所有，本项目仅用于课程实验。
+检测模型基于 Ultralytics YOLOv8 在 WIDER FACE 上微调；识别特征来自 DeepFace 的 VGGFace 预训练权重。数据集版权归原作者所有，本项目仅用于个人学习使用。
