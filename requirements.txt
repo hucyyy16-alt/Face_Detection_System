@@ -2,14 +2,14 @@
 # 实测环境：Windows 11 + Anaconda 虚拟环境 machine_vision + Python 3.10 + RTX 4060 Laptop
 # 下面的版本号是本项目跑通时实际安装的版本，按此安装可复现实验结果。
 #
-# 安装方法（在激活的 machine_vision 环境里执行）：
-#   pip install -r requirements.txt -i https://download.pytorch.org/whl/cu126
-# 说明：torch / torchvision 必须走 PyTorch 官方源或镜像源，PyPI 上默认给的是 CPU 版；
-#      若用 PyPI 装成了 CPU 版，ultralytics 会静默退回 CPU，速度慢约 16 倍。
-
-# ---- 深度学习框架（CUDA 12.6，对应显卡驱动 >= 525）----
-torch==2.14.1+cu126
-torchvision==0.29.1+cu126
+# 安装方法（分两步，先 PyTorch 源再 PyPI）：
+#   pip install torch==2.14.1+cu126 torchvision==0.29.1+cu126 \
+#     --index-url https://download.pytorch.org/whl/cu126
+#   pip install -r requirements.txt
+# 说明：torch / torchvision 必须走 PyTorch 官方源，PyPI 上默认给的是 CPU 版；
+#      PyTorch 源里没有 ultralytics / deepface / opencv 等包，所以两步不能合成一步。
+#      装错成 CPU 版时 ultralytics 会静默退回 CPU，速度慢约 16 倍。
+#      torch / torchvision 已在第一步装好，下面不再重复列出（否则第二步会去找 +cu126 版本而失败）。
 
 # ---- 目标检测：YOLOv8n 训练与推理 ----
 ultralytics==8.4.55
@@ -33,7 +33,7 @@ retina-face==0.0.19
 onnxruntime==1.23.2
 
 # 注意：
-# 1) 环境里 opencv-contrib-python-headless会与cv2模块冲突。
-# 2) 只有 CPU 的机器：把上面两行 torch 换成 torch==2.14.1 与 torchvision==0.29.1（去掉 +cu126），
+# 1) 环境里 opencv-contrib-python-headless 会与 cv2 模块冲突。
+# 2) 只有 CPU 的机器：第一步改为 pip install torch==2.14.1 torchvision==0.29.1（去掉 +cu126），
 #    并把 main.py 里的 DEVICE 改成 "cpu"。
 # 3) 首次运行 main.py 会自动下载 VGG-Face 权重（约 553 MB）到 DEEPFACE_HOME 指向的目录。
