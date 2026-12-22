@@ -131,6 +131,8 @@ python train.py      # 100 epochs, imgsz=640, batch=16
 
 检测模型基于 Ultralytics YOLOv8 在 WIDER FACE 上微调；识别特征来自 DeepFace 的 VGGFace 预训练权重。数据集版权归原作者所有，本项目仅用于个人学习使用。
 
+> MIT 仅覆盖本仓库源码；YOLO / VGG-Face 预训练权重与 WIDER FACE / ORL 数据集为第三方资产，遵循各自许可，不包含在本项目许可证内。
+
 ## About
 
 A real-time face detection & recognition pipeline: YOLOv8n (fine-tuned on WIDER FACE) for detection, DeepFace VGG-Face embeddings with cosine distance for recognition, and OpenCV Haar cascades as a baseline. Includes three reproducible comparison experiments (detection quality, YOLO parameter sweep, recognition accuracy) with raw JSON data and plots.
