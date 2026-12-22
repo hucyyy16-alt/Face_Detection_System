@@ -23,7 +23,8 @@ import time
 import cv2
 import numpy as np
 
-ROOT = r"D:\python-learning\机器视觉\Face_Detection_System"
+# 项目根 = 本文件上三级（比较实验/code/detect_eval.py -> 根），换机器也能跑
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 VAL_IMG = os.path.join(ROOT, "dataset", "images", "val")
 VAL_LAB = os.path.join(ROOT, "dataset", "labels", "val")
 OUT_DIR = os.path.join(ROOT, "比较实验", "02_YOLO与Haar对比", "data")
