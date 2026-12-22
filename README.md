@@ -1,10 +1,16 @@
 # 人脸检测与识别系统
 
+> **YOLOv8n face detection + VGG-Face recognition — with reproducible Haar-baseline and accuracy experiments on WIDER FACE / ORL.**
+
+![Python 3.10](https://img.shields.io/badge/Python-3.10-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![YOLOv8n](https://img.shields.io/badge/detector-YOLOv8n-orange) ![VGG-Face](https://img.shields.io/badge/recognizer-VGG--Face-purple)
+
 《人脸检测与识别》的完整实现：摄像头实时检测 → 深度特征提取 → 与本地底库比对 → 屏幕标注身份，另附三组可复现的对比实验与评测脚本。
 
 检测用自己训练的 **YOLOv8n**（WIDER FACE 微调），识别用 **DeepFace VGG-Face** 的 4096 维特征 + 余弦距离，传统方法用 **OpenCV Haar 级联** 作对照。
 
 ## 效果速览
+
+![YOLOv8n 与 Haar 级联在同一视频帧上的检测对比](比较实验/02_YOLO与Haar对比/assets/cmp_video_frame.jpg)
 
 | 任务 | 指标 | 本方案 | 传统 Haar |
 | --- | --- | --- | --- |
@@ -14,6 +20,8 @@
 | 系统实时性（RTX 4060 Laptop） | 端到端帧率 | **28–35 FPS** | — |
 
 > 识别 100% 是在 ORL 受控灰度正面照上得到的上限值，真实摄像头下会下降，原因见文末「已知限制」。
+
+![不同人脸尺寸下的召回率分桶对比](比较实验/02_YOLO与Haar对比/assets/fig_bucket.png)
 
 ## 目录结构
 
@@ -33,10 +41,10 @@ Face_Detection_System/
 │   ├── 01_YOLO参数对比/
 │   ├── 02_YOLO与Haar对比/
 │   └── 03_人脸识别准确率/
-└── 人脸检测与识别系统.docx   # 系统设计说明、指标含义、验收 Q&A（18 页）
+└── LICENSE                  # MIT
 ```
 
-`dataset/`、`runs/`、`face_db/`、`_models/`、演示视频不进仓库（体积或隐私原因），获取方式见下文。
+`dataset/`、`runs/`、`face_db/`、演示视频不进仓库（体积或隐私原因），获取方式见下文。
 
 ## 环境
 
@@ -46,10 +54,16 @@ Face_Detection_System/
 ```bash
 conda create -n machine_vision python=3.10 -y
 conda activate machine_vision
-pip install -r requirements.txt -i https://download.pytorch.org/whl/cu126
+
+# 1) torch / torchvision 必须走 PyTorch 源（PyPI 默认给的是 CPU 版）
+pip install torch==2.14.1+cu126 torchvision==0.29.1+cu126 \
+  --index-url https://download.pytorch.org/whl/cu126
+
+# 2) 其余依赖走 PyPI
+pip install -r requirements.txt
 ```
 
-`torch` 必须走 PyTorch 源，PyPI 默认给的是 CPU 版；装错时 `ultralytics` 只打一行警告就退回 CPU，速度慢约 16 倍。
+`torch` 装错成 CPU 版时，`ultralytics` 只打一行警告就退回 CPU，速度慢约 16 倍。CPU 机器请把上面两行改为不带 `+cu126` 的版本（见 `requirements.txt` 注释）。
 
 ## 快速开始
 
@@ -64,7 +78,7 @@ face_db/
     └── 01.jpg
 ```
 
-每张照片各提取一个特征，识别时逐张比对取最近，**不做平均**——多角度照片取平均会得到一张“谁都不像”的中间脸。
+每张照片各提取一个特征，识别时逐张比对取最近，**不做平均**——多角度照片取平均会得到一张"谁都不像"的中间脸。
 
 **2. 运行系统**：
 
@@ -85,7 +99,11 @@ python 识别准确率.py
 **4. 跑检测对比**：
 
 ```bash
-python 比较实验/code/detect_eval.py --stage main
+python 比较实验/code/detect_eval.py main    # 主对比表（WIDER val 抽样 1500 张）
+python 比较实验/code/detect_eval.py sweep   # Haar / YOLO 参数扫描
+python 比较实验/code/detect_eval.py light   # 光照鲁棒性
+python 比较实验/code/detect_eval.py speed   # 视频上的速度对比
+python 比较实验/code/yolo_params.py         # YOLO 自己的 conf / imgsz 对比（终端出表）
 ```
 
 ## 数据与复现
@@ -112,3 +130,7 @@ python train.py      # 100 epochs, imgsz=640, batch=16
 ## 说明
 
 检测模型基于 Ultralytics YOLOv8 在 WIDER FACE 上微调；识别特征来自 DeepFace 的 VGGFace 预训练权重。数据集版权归原作者所有，本项目仅用于个人学习使用。
+
+## About
+
+A real-time face detection & recognition pipeline: YOLOv8n (fine-tuned on WIDER FACE) for detection, DeepFace VGG-Face embeddings with cosine distance for recognition, and OpenCV Haar cascades as a baseline. Includes three reproducible comparison experiments (detection quality, YOLO parameter sweep, recognition accuracy) with raw JSON data and plots.
